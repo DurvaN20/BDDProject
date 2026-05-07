@@ -1,2 +1,2 @@
 # BDDProject
-Author-Durva Mehta
+Author-Durva Mehta QA
